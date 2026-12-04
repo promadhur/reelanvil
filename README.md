@@ -18,7 +18,13 @@ Drop `SKILL.md` into your project or agent skills directory:
 - **Codex / Cursor / GitHub Copilot**: Keep `SKILL.md` at the repo root and reference `@SKILL.md` when starting a reel.
 - **Gemini**: Attach `SKILL.md` or paste its contents at the start of a session.
 
-The agent will first ask you for your niche and topic, then run the 11-question intake, recommend a stack and 2-second hook, write `video.md`, and wait for your approval before creating files or running commands.
+The agent will first ask you for your niche and topic, then run the 12-question intake, recommend a stack and 2-second hook, write `video.md`, and wait for your approval before creating files or running commands.
+
+## Styles — pick a look after seeing the preview
+
+Open `styles/gallery.html` and watch the previews: **103 video styles** from [sunsiyuan/awesome-claude-video-styles](https://github.com/sunsiyuan/awesome-claude-video-styles) (CC BY 4.0, with attribution — videos and prompts belong to their creators). Click a style to copy its instruction, e.g. `Use ReelAnvil style: linear-style-launch-video`.
+
+**12 styles have a ready ReelAnvil theme** (palette, typography, motion, layout in `styles/themes.json`): Linear, Kurzgesagt, Stripe Gradient, Manus, Terminal, 3Blue1Brown, Bar Chart Race, Neon Sign, Glitch Streetwear, Paper Storybook, Star Wars Crawl, Windows XP. Any other style can be built from its preview — the agent writes a custom theme in its own words, never copying the original prompt.
 
 ## Local Assets
 

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>captions</title>
+  <style>
+    @font-face {
+      font-family: "ReelSans";
+      src: url("../assets/fonts/inter-var.woff2") format("woff2");
+      font-weight: 400 800;
+      font-display: block;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: transparent;
+      font-family: "ReelSans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    #root {
+      width: 1080px;
+      height: 1920px;
+      padding: 280px 200px 600px 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .caption-slot {
+      position: relative;
+      width: 100%;
+      min-height: 160px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .cue {
+      position: absolute;
+      bottom: 0;
+      max-width: 100%;
+      padding: 18px 30px;
+      border-radius: 16px;
+      background: rgba(8, 9, 10, 0.85);
+      color: #F7F8F8;
+      font-size: 44px;
+      line-height: 1.2;
+      font-weight: 700;
+      text-align: center;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-duration="15">
+    <div class="caption-slot" id="slot"></div>
+  </div>
+
+  <script src="../assets/vendor/gsap.min.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+
+    // Longer cues from reel.json are split into 3-5 word phrases within their exact time windows.
+    const phrases = [
+      { start: 0.0, duration: 2.0, text: "Stop editing. Start forging." },
+      { start: 2.0, duration: 1.3, text: "Answer 11 questions" },
+      { start: 3.3, duration: 1.7, text: "the agent picks your stack." },
+      { start: 5.0, duration: 1.6, text: "One JSON drives" },
+      { start: 6.6, duration: 1.9, text: "every scene, every colour." },
+      { start: 8.5, duration: 3.0, text: "Local render, watermark-free." },
+      { start: 11.5, duration: 3.5, text: "Forge your first reel today." }
+    ];
+
+    function buildCaptionsTimeline() {
+      const slot = document.getElementById("slot");
+      const capTl = gsap.timeline({ paused: true });
+
+      phrases.forEach((phrase, idx) => {
+        const el = document.createElement("div");
+        el.className = "cue";
+        el.id = "p" + idx;
+        el.textContent = phrase.text;
+        slot.appendChild(el);
+
+        const outAt = phrase.start + phrase.duration - 0.12;
+        capTl.fromTo(el, { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.14, ease: "power2.out" }, phrase.start);
+        capTl.to(el, { y: -8, opacity: 0, duration: 0.12, ease: "power2.in" }, outAt);
+      });
+
+      window.__timelines["captions"] = capTl;
+    }
+
+    buildCaptionsTimeline();
+  </script>
+</body>
+</html>

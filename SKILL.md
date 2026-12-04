@@ -50,7 +50,7 @@ Write every template, script, and scene file the way a working developer writes 
 
 ## Workflow
 
-1. **Intake (Questionnaire)**: Ask the 11-item questionnaire below — always ask the user for their niche (Q1) and topic (Q2) first, in plain words, and do not guess either one. Skip any item already answered in the prompt or `video.md`.
+1. **Intake (Questionnaire)**: Ask the 12-item questionnaire below — always ask the user for their niche (Q1) and topic (Q2) first, in plain words, and do not guess either one. After Q1–Q2, show the user the style picker (`styles/gallery.html`) so they can pick a style after seeing its preview. Skip any item already answered in the prompt or `video.md`.
 2. **Brief & Stack Lock**: Write or update `video.md` with the recommended stack, template choice, first-2-second hook, scene-by-scene timing, licence notes, and build order. Ask for approval before writing code.
 3. **Scaffold**: Create the project folder and `data/reel.json` (read-only until approved).
 4. **Build Scene-by-Scene**: Implement Scene 1 (0–2s Hook) first, then each subsequent scene (one file per scene, <=150 lines).
@@ -60,7 +60,7 @@ Write every template, script, and scene file the way a working developer writes 
 
 ## Questionnaire
 
-Present these 11 questions in one numbered message. **Ask Q1 and Q2 first and wait for the user's answer before recommending a stack, hook, or template — never guess the niche or the topic.** If the user already supplied partial details, use them; for anything else, infer a sensible default and confirm it.
+Present these 12 questions in one numbered message. **Ask Q1 and Q2 first and wait for the user's answer before recommending a stack, hook, or template — never guess the niche or the topic.** For Q12, point the user at `styles/gallery.html` (103 styles with preview GIFs) and let them pick after watching the preview — do not pick a style for them. If the user already supplied partial details, use them; for anything else, infer a sensible default and confirm it.
 
 1. **Niche**: What niche / audience is this reel for? (e.g. personal finance, fitness, coding, history, cooking, optometry) — ask the user, do not assume it from the channel or earlier reels.
 2. **Topic**: Within that niche, what is this one reel about, in 1–2 sentences? What exact point should the viewer walk away with?
@@ -73,6 +73,7 @@ Present these 11 questions in one numbered message. **Ask Q1 and Q2 first and wa
 9. **Captions**: `Yes` (burned-in word/phrase captions — recommended) or `No`?
 10. **Assets**: None (pure code), local files (logo, SVG, screenshots, audio, `.woff2` fonts), or placeholder shapes first?
 11. **Token budget**: `Tight` (reuse starter template + JSON swap only), `Standard` (custom 2–4 scenes), or `High` (custom 3D/Manim/Blender scenes)?
+12. **Style**: Which look, after seeing the preview? Pick from `styles/gallery.html` — 103 styles, 12 with a ready ReelAnvil theme in `styles/themes.json` (Linear, Kurzgesagt, Stripe, Manus, Terminal, 3Blue1Brown, Bar Chart Race, Neon Sign, Glitch, Paper Storybook, Star Wars Crawl, Windows XP). Say the style id, e.g. `linear-style-launch-video`. If the style has no ready theme, the agent builds a custom theme from its preview + description, in its own words — never copy the original prompt, and never claim the sample video as its own.
 
 ## Stack Decision Table
 
@@ -125,6 +126,7 @@ reel-project/
 ## 1. Questionnaire Summary
 - **Niche**: <user's niche / audience — asked, never guessed>
 - **Topic**: <1–2 sentence core message within that niche>
+- **Style**: <style id from styles/gallery.html, e.g. linear-style-launch-video — picked by the user after seeing the preview>
 - **Platform**: Instagram Reels | TikTok | YouTube Shorts | LinkedIn
 - **Goal**: Explain | Demo | Tutorial | Data Visual | Loop | CTA
 - **Dimension**: 2D | 3D | 4D (3D over time)

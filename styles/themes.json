@@ -1,0 +1,306 @@
+{
+  "count": 12,
+  "note": "12 curated themes with full ReelAnvil specs (palette, type, motion, layout) written for this repo. The other 91 styles in styles.json are listed with previews \u2014 an agent can build a custom theme from any of them by studying its preview and description, in its own words.",
+  "themes": [
+    {
+      "id": "linear-style-launch-video",
+      "name": "Linear Style Launch",
+      "category": "Launch Videos",
+      "best_for": "Software / AI product launches, quiet premium feel",
+      "palette": {
+        "background": "#08090A",
+        "surface": "#101214",
+        "text": "#F7F8F8",
+        "muted": "#8A8F98",
+        "accent": "#5E6AD2",
+        "accent2": "#FFFFFF"
+      },
+      "typography": {
+        "headline": "Inter, tight tracking, sentence case",
+        "body": "Inter, 34-40px, muted grey"
+      },
+      "motion": {
+        "pace": "Slow, precise glide",
+        "signature": "UI glides low across dark, one white line to close",
+        "ease": "power2.out, long holds"
+      },
+      "layout": "Lots of empty dark space, one element at a time, no clutter",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "kurzgesagt-style-what-if",
+      "name": "Kurzgesagt Style Explainer",
+      "category": "Explainers",
+      "best_for": "Big science / what-if explainers",
+      "palette": {
+        "background": "#121212",
+        "surface": "#1E1E1E",
+        "text": "#FFFFFF",
+        "muted": "#B8B8B8",
+        "accent": "#FFD02F",
+        "accent2": "#FF6B35"
+      },
+      "typography": {
+        "headline": "Bold rounded sans, huge, flat colours",
+        "body": "Clean sans, short lines"
+      },
+      "motion": {
+        "pace": "Steady, playful zooms",
+        "signature": "Flat vector shapes, birds/planets, bold colour blocks",
+        "ease": "power2.out"
+      },
+      "layout": "Centred flat illustration, headline above, one idea per beat",
+      "stack": "HyperFrames (flat shapes) / Manim for diagrams"
+    },
+    {
+      "id": "stripe-style-gradient-launch",
+      "name": "Stripe Style Gradient Launch",
+      "category": "Launch Videos",
+      "best_for": "Fintech / SaaS launches, bright and precise",
+      "palette": {
+        "background": "#FFFFFF",
+        "surface": "#F6F9FC",
+        "text": "#0A2540",
+        "muted": "#425466",
+        "accent": "#635BFF",
+        "accent2": "#00D4FF"
+      },
+      "typography": {
+        "headline": "Navy, big, confident",
+        "body": "Navy-grey, generous spacing"
+      },
+      "motion": {
+        "pace": "Smooth, flowing",
+        "signature": "Slanted gradient band, UI cards floating with soft shadows, numbers counting up",
+        "ease": "power2.out"
+      },
+      "layout": "White space, gradient band across the top, cards in layers",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "manus-style-launch-video",
+      "name": "Manus Style Launch",
+      "category": "Launch Videos",
+      "best_for": "Keynote-style AI product launches",
+      "palette": {
+        "background": "#F5F0E8",
+        "surface": "#FFFFFF",
+        "text": "#1A1A1A",
+        "muted": "#6B6560",
+        "accent": "#8A6D3B",
+        "accent2": "#E8E0D0"
+      },
+      "typography": {
+        "headline": "Serif-ish, elegant, generous leading",
+        "body": "Warm grey, calm"
+      },
+      "motion": {
+        "pace": "Slow, keynote beats",
+        "signature": "Words out of a blur, glass cards over landscapes, 'New ___' dividers",
+        "ease": "power3.out"
+      },
+      "layout": "Porcelain background, one line per beat, glass cards",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "claude-code-style-terminal-launch",
+      "name": "Terminal Launch",
+      "category": "Launch Videos",
+      "best_for": "Developer tools, CLI / agent products",
+      "palette": {
+        "background": "#D97757",
+        "surface": "#1F1F1F",
+        "text": "#F5F0E8",
+        "muted": "#A8A29E",
+        "accent": "#7ED957",
+        "accent2": "#D97757"
+      },
+      "typography": {
+        "headline": "Monospace, typed key by key",
+        "body": "Monospace, terminal green diffs"
+      },
+      "motion": {
+        "pace": "Typed, ticking",
+        "signature": "One command typed out, steps streaming with green diffs, four terminals ticking green",
+        "ease": "steps / power1.out"
+      },
+      "layout": "Black terminal window on terracotta, install line to close",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "3blue1brown-style-math-explainer",
+      "name": "3Blue1Brown Style Math Explainer",
+      "category": "Explainers",
+      "best_for": "Maths, STEM, data explainers",
+      "palette": {
+        "background": "#0B0E14",
+        "surface": "#111827",
+        "text": "#E5E7EB",
+        "muted": "#9CA3AF",
+        "accent": "#3B82F6",
+        "accent2": "#FACC15"
+      },
+      "typography": {
+        "headline": "Clean sans, equations in blue/yellow",
+        "body": "Grey, precise"
+      },
+      "motion": {
+        "pace": "Slow, deliberate, one transform at a time",
+        "signature": "A shape morphs step by step, highlights in blue and yellow",
+        "ease": "power2.inOut"
+      },
+      "layout": "Dark canvas, one diagram centred, minimal text",
+      "stack": "Manim + HyperFrames composite"
+    },
+    {
+      "id": "bar-chart-race",
+      "name": "Bar Chart Race",
+      "category": "Data & News",
+      "best_for": "Rankings changing over time",
+      "palette": {
+        "background": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "text": "#0F172A",
+        "muted": "#64748B",
+        "accent": "#2563EB",
+        "accent2": "#F59E0B"
+      },
+      "typography": {
+        "headline": "Bold sans, big numbers",
+        "body": "Grey labels"
+      },
+      "motion": {
+        "pace": "Continuous, racing",
+        "signature": "Bars grow, shrink and swap places as the year ticks",
+        "ease": "power1.out"
+      },
+      "layout": "Full-width bars, year big in the corner, one ranking per frame",
+      "stack": "HyperFrames / p5.js inside HyperFrames"
+    },
+    {
+      "id": "neon-shop-sign",
+      "name": "Hong Kong Neon Sign",
+      "category": "Signs & Posters",
+      "best_for": "Night, city, music, shop promos",
+      "palette": {
+        "background": "#0A0A12",
+        "surface": "#14141F",
+        "text": "#FFFFFF",
+        "muted": "#A1A1AA",
+        "accent": "#FF2D78",
+        "accent2": "#00E5FF"
+      },
+      "typography": {
+        "headline": "Bold, glowing, neon tube letters",
+        "body": "Small, dim, street-sign style"
+      },
+      "motion": {
+        "pace": "Flicker then steady glow",
+        "signature": "Neon tubes buzz on, glow and reflect, rain optional",
+        "ease": "power2.out"
+      },
+      "layout": "Dark street, one glowing sign centred, rest in shadow",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "glitch-streetwear-drop",
+      "name": "Glitch Streetwear Drop",
+      "category": "Logos & Brand",
+      "best_for": "Streetwear, sneakers, drops",
+      "palette": {
+        "background": "#000000",
+        "surface": "#111111",
+        "text": "#FFFFFF",
+        "muted": "#A3A3A3",
+        "accent": "#FF0033",
+        "accent2": "#00FFCC"
+      },
+      "typography": {
+        "headline": "Heavy, uppercase, RGB-split",
+        "body": "Small, clipped, urgent"
+      },
+      "motion": {
+        "pace": "Fast cuts, every second",
+        "signature": "RGB split, scan lines, hard glitch cuts",
+        "ease": "power4.out"
+      },
+      "layout": "Black, one product, huge type, no soft edges",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "paper-storybook-intro",
+      "name": "Paper Cut Storybook Intro",
+      "category": "Titles & Intros",
+      "best_for": "Kids, stories, warm openers",
+      "palette": {
+        "background": "#FDF6E3",
+        "surface": "#FFFDF5",
+        "text": "#3B2F2F",
+        "muted": "#8A7D6B",
+        "accent": "#E2725B",
+        "accent2": "#7FB069"
+      },
+      "typography": {
+        "headline": "Soft, rounded, storybook",
+        "body": "Warm brown, gentle"
+      },
+      "motion": {
+        "pace": "Slow, layered, paper unfolding",
+        "signature": "Layered paper cut-outs slide in like a pop-up book",
+        "ease": "power2.out"
+      },
+      "layout": "Cream paper, layered shapes, soft shadows",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "star-wars-style-opening-crawl",
+      "name": "Star Wars Style Opening Crawl",
+      "category": "Titles & Intros",
+      "best_for": "Epic openers, team / birthday / graduation films",
+      "palette": {
+        "background": "#000000",
+        "surface": "#000000",
+        "text": "#FFE81F",
+        "muted": "#FFFFFF",
+        "accent": "#FFE81F",
+        "accent2": "#4A90D9"
+      },
+      "typography": {
+        "headline": "Yellow, bold, perspective crawl",
+        "body": "Yellow paragraphs rolling away"
+      },
+      "motion": {
+        "pace": "Slow upward crawl",
+        "signature": "Blue line, title shrinking into space, yellow text rolling away in perspective",
+        "ease": "none (constant crawl)"
+      },
+      "layout": "Black, blue line, centred crawl, planet at the end",
+      "stack": "HyperFrames"
+    },
+    {
+      "id": "windows-xp-style-error-meme",
+      "name": "Windows XP Style Error Meme",
+      "category": "Games & Memes",
+      "best_for": "Nostalgia memes, funny life errors",
+      "palette": {
+        "background": "#008080",
+        "surface": "#ECE9D8",
+        "text": "#000000",
+        "muted": "#666666",
+        "accent": "#0058E6",
+        "accent2": "#FF0000"
+      },
+      "typography": {
+        "headline": "Tahoma, small, system UI",
+        "body": "Tahoma, error-dialog text"
+      },
+      "motion": {
+        "pace": "Dialogs pile up, smearing",
+        "signature": "XP desktop, error dialogs about your life piling up, then blue screen",
+        "ease": "power2.out"
+      },
+      "layout": "Green-hill desktop, grey dialog boxes, blue title bars",
+      "stack": "HyperFrames"
+    }
+  ]
+}

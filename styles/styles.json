@@ -1,0 +1,938 @@
+{
+  "source": {
+    "list": "sunsiyuan/awesome-claude-video-styles",
+    "url": "https://github.com/sunsiyuan/awesome-claude-video-styles",
+    "license": "CC BY 4.0 \u2014 the list and its organisation are shared under CC BY 4.0; every video and prompt belongs to its creator",
+    "note": "ReelAnvil lists these styles with attribution and links to the original previews and templates. It does not copy the original prompts or claim the sample videos as its own. Style names that match real brands (Linear, Kurzgesagt, Star Wars, Windows XP, etc.) are used as in the source list \u2014 as a description of a look to be inspired by, not as an endorsement or affiliation."
+  },
+  "count": 103,
+  "styles": [
+    {
+      "id": "apple-style-product-teardown",
+      "name": "Apple Style Product Teardown",
+      "category": "3D",
+      "description": "Your product bursts apart layer by layer, hangs so you can see inside, then closes \u2014 like an Apple keynote teardown",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/apple-style-product-teardown.gif",
+      "template_url": "https://ultramotion.ai/templates/apple-style-product-teardown/",
+      "sample_by": ""
+    },
+    {
+      "id": "game-cinematic-3d-world",
+      "name": "Game Cinematic 3D World",
+      "category": "3D",
+      "description": "Water, a boat, a valley \u2014 rendered live in the browser like a AAA game cutscene",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/game-cinematic-3d-world.gif",
+      "template_url": "https://ultramotion.ai/templates/game-cinematic-3d-world/",
+      "sample_by": "@MengTo"
+    },
+    {
+      "id": "pixar-style-3d-short",
+      "name": "Pixar Style 3D Short",
+      "category": "3D",
+      "description": "A few cartoon characters and one gag, lit and cut like an animated feature",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/pixar-style-3d-short.gif",
+      "template_url": "https://ultramotion.ai/templates/pixar-style-3d-short/",
+      "sample_by": "@somasoma_blue"
+    },
+    {
+      "id": "interstellar-black-hole",
+      "name": "Interstellar Style Science Simulation",
+      "category": "3D",
+      "description": "Black holes, particle colliders \u2014 things you can\u2019t see, built from real physics as a cinematic 3D film",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/interstellar-black-hole.gif",
+      "template_url": "https://ultramotion.ai/templates/interstellar-black-hole/",
+      "sample_by": "@Voxyz_ai"
+    },
+    {
+      "id": "voxel-diorama",
+      "name": "Voxel Diorama (Minecraft Style)",
+      "category": "3D",
+      "description": "A floating island built from voxel blocks \u2014 a little house, trees, a character \u2014 turning slowly",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/voxel-diorama.gif",
+      "template_url": "https://ultramotion.ai/templates/voxel-diorama/",
+      "sample_by": "@blueemi99"
+    },
+    {
+      "id": "90s-demoscene",
+      "name": "90s Demoscene Demo",
+      "category": "3D",
+      "description": "One html file and zero assets: procedural effects, one section after another, synced to the music",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/90s-demoscene.gif",
+      "template_url": "https://ultramotion.ai/templates/90s-demoscene/",
+      "sample_by": "@JustinPerea"
+    },
+    {
+      "id": "masterpiece-movie-scene",
+      "name": "Masterpiece Movie Scene",
+      "category": "AI Cinematic",
+      "description": "The moment behind a famous painting, played as a live-action film scene that settles into the painting itself",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/masterpiece-movie-scene.gif",
+      "template_url": "https://ultramotion.ai/templates/masterpiece-movie-scene/",
+      "sample_by": "Da\u54d2\u54d2\u54d2"
+    },
+    {
+      "id": "fly-into-the-painting",
+      "name": "Fly Into the Painting",
+      "category": "AI Cinematic",
+      "description": "One continuous flight through the world of a painting, landing on the painting itself",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/fly-into-the-painting.gif",
+      "template_url": "https://ultramotion.ai/templates/fly-into-the-painting/",
+      "sample_by": "\u6545\u6587\u613f."
+    },
+    {
+      "id": "dreamcore-giant-creatures",
+      "name": "Dreamcore Giant Creatures",
+      "category": "AI Cinematic",
+      "description": "Giant fish overgrown with forest drifting over a sunny meadow, wide and low, like a dream you\u2019ve been to",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/dreamcore-giant-creatures.gif",
+      "template_url": "https://ultramotion.ai/templates/dreamcore-giant-creatures/",
+      "sample_by": "\u8317Debussy"
+    },
+    {
+      "id": "manus-style-launch-video",
+      "name": "Manus Style Launch Video",
+      "category": "Launch Videos",
+      "description": "A keynote-style launch film: porcelain grounds, words out of a blur, New ___ dividers, your UI with a cursor, glass cards over landscapes, One More Thing",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/manus-style-launch-video.gif",
+      "template_url": "https://ultramotion.ai/templates/manus-style-launch-video/",
+      "sample_by": ""
+    },
+    {
+      "id": "linear-style-launch-video",
+      "name": "Linear Style Launch Video",
+      "category": "Launch Videos",
+      "description": "A dark, quiet, precise launch film: your UI lying in the dark, the camera gliding low across it with shallow focus, an ask typed key by key, the answer arriving row by row, one white line on black to close",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/linear-style-launch-video.gif",
+      "template_url": "https://ultramotion.ai/templates/linear-style-launch-video/",
+      "sample_by": ""
+    },
+    {
+      "id": "claude-code-style-terminal-launch",
+      "name": "Claude Code Style Terminal Launch Video",
+      "category": "Launch Videos",
+      "description": "A launch film for a developer tool: a black terminal on terracotta, one command typed out, the agent's steps streaming with green diffs, the result building in a window beside it, four terminals ticking green, the install line to close",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/claude-code-style-terminal-launch.gif",
+      "template_url": "https://ultramotion.ai/templates/claude-code-style-terminal-launch/",
+      "sample_by": ""
+    },
+    {
+      "id": "apple-style-software-launch",
+      "name": "Apple Style Software Launch Video",
+      "category": "Launch Videos",
+      "description": "A black-screen software launch, one line a beat: every verb acted out by its own word, the work hopping from laptop to tablet to phone, then the price, the apps in colour, the logo",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/apple-style-software-launch.gif",
+      "template_url": "https://ultramotion.ai/templates/apple-style-software-launch/",
+      "sample_by": ""
+    },
+    {
+      "id": "stripe-style-gradient-launch",
+      "name": "Stripe Style Gradient Launch Video",
+      "category": "Launch Videos",
+      "description": "A bright, precise launch film: a slanted band of flowing gradient, big navy headlines, UI cards floating in layers with long soft shadows, numbers counting up, a globe with arcs of light",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/stripe-style-gradient-launch.gif",
+      "template_url": "https://ultramotion.ai/templates/stripe-style-gradient-launch/",
+      "sample_by": ""
+    },
+    {
+      "id": "arc-browser-style-launch",
+      "name": "Arc Browser Style Launch Video",
+      "category": "Launch Videos",
+      "description": "A cheeky launch film: a montage of public-domain archival first attempts in old-TV frames, soft serif words on black, your product in pastels, an electric-blue end card",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/arc-browser-style-launch.gif",
+      "template_url": "https://ultramotion.ai/templates/arc-browser-style-launch/",
+      "sample_by": ""
+    },
+    {
+      "id": "nothing-style-product-reveal",
+      "name": "Nothing Style Product Reveal",
+      "category": "Launch Videos",
+      "description": "A hardware reveal: studio renders cut every second in an off-white void, a clear back and a dot-matrix light grid that draws, tiny typewriter captions, the insides flying apart on black, the colourways in a row",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/nothing-style-product-reveal.gif",
+      "template_url": "https://ultramotion.ai/templates/nothing-style-product-reveal/",
+      "sample_by": ""
+    },
+    {
+      "id": "ai-app-before-after-ad",
+      "name": "AI App Before/After Ad",
+      "category": "Launch Videos",
+      "description": "The format AI apps run most on TikTok: a hook banner, a photo wiped into the AI result, your photo \u2295 style, a split, a store end card \u2014 new copy, new variant",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ai-app-before-after-ad.gif",
+      "template_url": "https://ultramotion.ai/templates/ai-app-before-after-ad/",
+      "sample_by": ""
+    },
+    {
+      "id": "app-feature",
+      "name": "Apple Liquid Glass App Feature",
+      "category": "Launch Videos",
+      "description": "A feature launch, release notes, a product tour",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/app-feature.gif",
+      "template_url": "https://ultramotion.ai/templates/app-feature/",
+      "sample_by": ""
+    },
+    {
+      "id": "product-demo",
+      "name": "Product Demo Video",
+      "category": "Launch Videos",
+      "description": "A launch or a new feature: your real app in a phone or a browser, clicked, typed into, zoomed in on",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/product-demo.gif",
+      "template_url": "https://ultramotion.ai/templates/product-demo/",
+      "sample_by": ""
+    },
+    {
+      "id": "liquid-glass-logo-reveal",
+      "name": "Apple Liquid Glass Logo Reveal",
+      "category": "Logos & Brand",
+      "description": "A logo sting: dark glass sliding through navy, folding into a drop that bends your logo, then breaking open to leave it crisp, and a last beat on white in frosted glass",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/liquid-glass-logo-reveal.gif",
+      "template_url": "https://ultramotion.ai/templates/liquid-glass-logo-reveal/",
+      "sample_by": ""
+    },
+    {
+      "id": "ink-logo-reveal",
+      "name": "Ink in Water Logo Reveal",
+      "category": "Logos & Brand",
+      "description": "An opening ident for a studio, a brand, a film",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ink-logo-reveal.gif",
+      "template_url": "https://ultramotion.ai/templates/ink-logo-reveal/",
+      "sample_by": ""
+    },
+    {
+      "id": "product-reveal",
+      "name": "Particle Logo & Product Reveal",
+      "category": "Logos & Brand",
+      "description": "A product launch, a logo reveal, a brand opener",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/product-reveal.gif",
+      "template_url": "https://ultramotion.ai/templates/product-reveal/",
+      "sample_by": ""
+    },
+    {
+      "id": "milk-pour-loop",
+      "name": "Milk Pour Coffee Loop",
+      "category": "Logos & Brand",
+      "description": "A new drink on a caf\u00e9 menu screen or in an ad",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/milk-pour-loop.gif",
+      "template_url": "https://ultramotion.ai/templates/milk-pour-loop/",
+      "sample_by": ""
+    },
+    {
+      "id": "glitch-streetwear-drop",
+      "name": "Glitch Streetwear Drop",
+      "category": "Logos & Brand",
+      "description": "A streetwear or sneaker drop teaser",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/glitch-streetwear-drop.gif",
+      "template_url": "https://ultramotion.ai/templates/glitch-streetwear-drop/",
+      "sample_by": ""
+    },
+    {
+      "id": "city-model-reveal",
+      "name": "Particle City Model Reveal",
+      "category": "Logos & Brand",
+      "description": "A real-estate launch, a campus, a city plan",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/city-model-reveal.gif",
+      "template_url": "https://ultramotion.ai/templates/city-model-reveal/",
+      "sample_by": ""
+    },
+    {
+      "id": "glitch-security-launch",
+      "name": "Glitch Product Launch",
+      "category": "Logos & Brand",
+      "description": "A security or monitoring product launch",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/glitch-security-launch.gif",
+      "template_url": "https://ultramotion.ai/templates/glitch-security-launch/",
+      "sample_by": ""
+    },
+    {
+      "id": "tweet-to-video",
+      "name": "Tweet to Video",
+      "category": "Data & News",
+      "description": "A call, a question, an announcement on X: the post as the hook, the data behind it",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/tweet-to-video.gif",
+      "template_url": "https://ultramotion.ai/templates/tweet-to-video/",
+      "sample_by": ""
+    },
+    {
+      "id": "cnn-style-breaking-news",
+      "name": "CNN Style Breaking News",
+      "category": "Data & News",
+      "description": "Red 3D BREAKING NEWS letters swinging in, then your footage with a lower third, a LIVE bug and a ticker \u2014 played straight for news that isn't news",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/cnn-style-breaking-news.gif",
+      "template_url": "https://ultramotion.ai/templates/cnn-style-breaking-news/",
+      "sample_by": ""
+    },
+    {
+      "id": "collage-news-explainer",
+      "name": "Vox Style News Explainer",
+      "category": "Data & News",
+      "description": "This week's ruling, policy or record, explained with the real documents, a highlighter and red string",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/collage-news-explainer.gif",
+      "template_url": "https://ultramotion.ai/templates/collage-news-explainer/",
+      "sample_by": ""
+    },
+    {
+      "id": "bar-chart-race",
+      "name": "Bar Chart Race",
+      "category": "Data & News",
+      "description": "How a ranking of countries, cities or brands changed over decades",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/bar-chart-race.gif",
+      "template_url": "https://ultramotion.ai/templates/bar-chart-race/",
+      "sample_by": ""
+    },
+    {
+      "id": "election-night-map",
+      "name": "CNN Magic Wall Style Election Map",
+      "category": "Data & News",
+      "description": "An election night, results coming in place by place",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/election-night-map.gif",
+      "template_url": "https://ultramotion.ai/templates/election-night-map/",
+      "sample_by": ""
+    },
+    {
+      "id": "if-you-bought",
+      "name": "If You Had Bought It Then",
+      "category": "Data & News",
+      "description": "What a stock or fund did over ten years",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/if-you-bought.gif",
+      "template_url": "https://ultramotion.ai/templates/if-you-bought/",
+      "sample_by": ""
+    },
+    {
+      "id": "disaster-on-the-map",
+      "name": "3D Map Disaster Replay",
+      "category": "Data & News",
+      "description": "How an earthquake, a storm or a fire spread across the map",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/disaster-on-the-map.gif",
+      "template_url": "https://ultramotion.ai/templates/disaster-on-the-map/",
+      "sample_by": ""
+    },
+    {
+      "id": "mix-over-time",
+      "name": "Stacked Area Chart Animation",
+      "category": "Data & News",
+      "description": "How an energy mix, a revenue mix or a market share changed",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/mix-over-time.gif",
+      "template_url": "https://ultramotion.ai/templates/mix-over-time/",
+      "sample_by": ""
+    },
+    {
+      "id": "where-the-money-goes",
+      "name": "Where the Money Goes Infographic",
+      "category": "Data & News",
+      "description": "An income, a budget or a bill split by what it pays for",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/where-the-money-goes.gif",
+      "template_url": "https://ultramotion.ai/templates/where-the-money-goes/",
+      "sample_by": ""
+    },
+    {
+      "id": "road-to-the-title",
+      "name": "Playoff Bracket Replay",
+      "category": "Data & News",
+      "description": "Playoffs or a cup, one team\u2019s road to the final",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/road-to-the-title.gif",
+      "template_url": "https://ultramotion.ai/templates/road-to-the-title/",
+      "sample_by": ""
+    },
+    {
+      "id": "if-it-were-100",
+      "name": "If the World Were 100 People",
+      "category": "Data & News",
+      "description": "A population or a market shrunk to 100",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/if-it-were-100.gif",
+      "template_url": "https://ultramotion.ai/templates/if-it-were-100/",
+      "sample_by": ""
+    },
+    {
+      "id": "number-over-the-years",
+      "name": "Animated Chart Over the Years",
+      "category": "Data & News",
+      "description": "Births, house prices: one number over decades",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/number-over-the-years.gif",
+      "template_url": "https://ultramotion.ai/templates/number-over-the-years/",
+      "sample_by": ""
+    },
+    {
+      "id": "market-crash-night",
+      "name": "Market Crash Replay",
+      "category": "Data & News",
+      "description": "A crash, a liquidation night, a market day replayed",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/market-crash-night.gif",
+      "template_url": "https://ultramotion.ai/templates/market-crash-night/",
+      "sample_by": ""
+    },
+    {
+      "id": "film-opening-credits",
+      "name": "A24 Style Opening Credits",
+      "category": "Titles & Intros",
+      "description": "Opening titles for a documentary, a short film, a family film",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/film-opening-credits.gif",
+      "template_url": "https://ultramotion.ai/templates/film-opening-credits/",
+      "sample_by": ""
+    },
+    {
+      "id": "star-wars-style-opening-crawl",
+      "name": "Star Wars Style Opening Crawl",
+      "category": "Titles & Intros",
+      "description": "A blue line on black, a title shrinking into space, yellow paragraphs rolling away in perspective, a tilt down to a planet \u2014 an epic crawl for your team, birthday or graduation",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/star-wars-style-opening-crawl.gif",
+      "template_url": "https://ultramotion.ai/templates/star-wars-style-opening-crawl/",
+      "sample_by": ""
+    },
+    {
+      "id": "stranger-things-style-title",
+      "name": "Stranger Things Style Title Sequence",
+      "category": "Titles & Intros",
+      "description": "Red outlined letters glowing in the dark, sliding together from extreme close-ups into your title, over an '80s analog synth \u2014 for a show, podcast or game opener",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/stranger-things-style-title.gif",
+      "template_url": "https://ultramotion.ai/templates/stranger-things-style-title/",
+      "sample_by": ""
+    },
+    {
+      "id": "show-opener",
+      "name": "Cinematic Podcast Opener",
+      "category": "Titles & Intros",
+      "description": "The opening of a podcast, a series, a channel",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/show-opener.gif",
+      "template_url": "https://ultramotion.ai/templates/show-opener/",
+      "sample_by": ""
+    },
+    {
+      "id": "glitch-drama-title",
+      "name": "Glitch Title Card",
+      "category": "Titles & Intros",
+      "description": "A short drama, a thriller, an episode title",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/glitch-drama-title.gif",
+      "template_url": "https://ultramotion.ai/templates/glitch-drama-title/",
+      "sample_by": ""
+    },
+    {
+      "id": "glitch-podcast-intro",
+      "name": "Glitch Podcast Intro",
+      "category": "Titles & Intros",
+      "description": "A tech podcast, a cold open",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/glitch-podcast-intro.gif",
+      "template_url": "https://ultramotion.ai/templates/glitch-podcast-intro/",
+      "sample_by": ""
+    },
+    {
+      "id": "paper-storybook-intro",
+      "name": "Paper Cut Storybook Intro",
+      "category": "Titles & Intros",
+      "description": "The opener for a bedtime-story podcast or a kids\u2019 story channel",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/paper-storybook-intro.gif",
+      "template_url": "https://ultramotion.ai/templates/paper-storybook-intro/",
+      "sample_by": ""
+    },
+    {
+      "id": "paper-saul-bass-titles",
+      "name": "Saul Bass Style Title Sequence",
+      "category": "Titles & Intros",
+      "description": "A trailer or opening titles for a play, a film, an exhibition",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/paper-saul-bass-titles.gif",
+      "template_url": "https://ultramotion.ai/templates/paper-saul-bass-titles/",
+      "sample_by": ""
+    },
+    {
+      "id": "pixel-stream-starting",
+      "name": "Twitch Starting Soon Screen (Pixel Art)",
+      "category": "Titles & Intros",
+      "description": "The waiting screen before a stream, a countdown to go live",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/pixel-stream-starting.gif",
+      "template_url": "https://ultramotion.ai/templates/pixel-stream-starting/",
+      "sample_by": ""
+    },
+    {
+      "id": "street-fighter-style-vs-screen",
+      "name": "Street Fighter Style VS Screen",
+      "category": "Games & Memes",
+      "description": "A 90s arcade face-off: two pixel portraits slamming in, a flaming VS between them, stat bars, ROUND 1, FIGHT! \u2014 for any two things that should settle it",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/street-fighter-style-vs-screen.gif",
+      "template_url": "https://ultramotion.ai/templates/street-fighter-style-vs-screen/",
+      "sample_by": ""
+    },
+    {
+      "id": "windows-xp-style-error-meme",
+      "name": "Windows XP Style Error Meme",
+      "category": "Games & Memes",
+      "description": "An XP desktop under a green hill and blue sky, error dialogs about your life piling up and smearing across the screen, then a blue screen",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/windows-xp-style-error-meme.gif",
+      "template_url": "https://ultramotion.ai/templates/windows-xp-style-error-meme/",
+      "sample_by": ""
+    },
+    {
+      "id": "game-boy-style-mini-adventure",
+      "name": "Game Boy Style Mini Adventure",
+      "category": "Games & Memes",
+      "description": "An original Game Boy filling the vertical frame, a four-shade green screen booting up, your hero walking, talking, finding an item and levelling up \u2014 your day as a tiny game",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/game-boy-style-mini-adventure.gif",
+      "template_url": "https://ultramotion.ai/templates/game-boy-style-mini-adventure/",
+      "sample_by": ""
+    },
+    {
+      "id": "pixel-tournament-trailer",
+      "name": "Pixel Art Tournament Trailer",
+      "category": "Games & Memes",
+      "description": "A sports day, a league, a game night: the events one by one",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/pixel-tournament-trailer.gif",
+      "template_url": "https://ultramotion.ai/templates/pixel-tournament-trailer/",
+      "sample_by": ""
+    },
+    {
+      "id": "3blue1brown-style-math-explainer",
+      "name": "3Blue1Brown Style Math Explainer",
+      "category": "Explainers",
+      "description": "One idea in maths, shown so you see why: Manim-style animation on black, Computer Modern maths written in, one piece then all of them, narrated",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/3blue1brown-style-math-explainer.gif",
+      "template_url": "https://ultramotion.ai/templates/3blue1brown-style-math-explainer/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-yellowstone",
+      "name": "Kurzgesagt Style Yellowstone Supereruption",
+      "category": "Explainers",
+      "description": "A \"what if it happened tomorrow\" disaster, step by step: the magma chamber, the warnings, the eruption, its volume to scale, the flows, the ash map, a cooler planet, the odds \u2014 and back to a Yellowstone morning",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-yellowstone.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-yellowstone/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-black-hole",
+      "name": "Kurzgesagt Style Black Hole Life Story",
+      "category": "Explainers",
+      "description": "One thing from birth to death: a star in balance, fusion to iron, the supernova, the black hole, its glowing disk, and its slow evaporation",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-black-hole.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-black-hole/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-deep-sea-dive",
+      "name": "Kurzgesagt Style Deep Sea Dive",
+      "category": "Explainers",
+      "description": "One continuous shot straight down: the reef, the glowing dark, the Titanic, the vents, all the way to the bottom of the deepest trench",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-deep-sea-dive.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-deep-sea-dive/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-size-comparison",
+      "name": "Kurzgesagt Style Size Comparison",
+      "category": "Explainers",
+      "description": "Things lined up smallest to largest, the camera pulling back each time, until the last one dwarfs the rest \u2014 real sizes, narrated",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-size-comparison.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-size-comparison/",
+      "sample_by": ""
+    },
+    {
+      "id": "explain-a-number",
+      "name": "Flat Animation Explainer",
+      "category": "Explainers",
+      "description": "A narrated explainer: how big a surprising number really is",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/explain-a-number.gif",
+      "template_url": "https://ultramotion.ai/templates/explain-a-number/",
+      "sample_by": ""
+    },
+    {
+      "id": "chalkboard-lesson",
+      "name": "Chalkboard Animation",
+      "category": "Explainers",
+      "description": "A lesson, the answer to a why",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/chalkboard-lesson.gif",
+      "template_url": "https://ultramotion.ai/templates/chalkboard-lesson/",
+      "sample_by": ""
+    },
+    {
+      "id": "method-on-paper",
+      "name": "Hand-drawn Whiteboard Explainer",
+      "category": "Explainers",
+      "description": "A method, a book note, a few steps",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/method-on-paper.gif",
+      "template_url": "https://ultramotion.ai/templates/method-on-paper/",
+      "sample_by": ""
+    },
+    {
+      "id": "word-captions",
+      "name": "Hormozi Style Animated Captions",
+      "category": "Explainers",
+      "description": "Talking heads, interviews, podcast clips: each word lights up as it is said, key words in colour",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/word-captions.gif",
+      "template_url": "https://ultramotion.ai/templates/word-captions/",
+      "sample_by": ""
+    },
+    {
+      "id": "ali-abdaal-style-talking-head",
+      "name": "Ali Abdaal Style Talking-Head Graphics",
+      "category": "Explainers",
+      "description": "Your talking-head clip cut like a productivity YouTuber's: punch-ins on every cut, a numbered chapter card with a hand-drawn doodle for each point, the key line in bold white caps",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ali-abdaal-style-talking-head.gif",
+      "template_url": "https://ultramotion.ai/templates/ali-abdaal-style-talking-head/",
+      "sample_by": ""
+    },
+    {
+      "id": "talking-head-captions",
+      "name": "K-Variety Show Captions",
+      "category": "Explainers",
+      "description": "On your own talking-head video: food tours, explainers, vlogs",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/talking-head-captions.gif",
+      "template_url": "https://ultramotion.ai/templates/talking-head-captions/",
+      "sample_by": ""
+    },
+    {
+      "id": "karaoke-lyric-video",
+      "name": "Apple Music Sing Style Lyric Video",
+      "category": "Lyrics & Music",
+      "description": "A lyric video for your song, each word lighting up as it is sung",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/karaoke-lyric-video.gif",
+      "template_url": "https://ultramotion.ai/templates/karaoke-lyric-video/",
+      "sample_by": ""
+    },
+    {
+      "id": "fluid-light-teaser",
+      "name": "Spotify Canvas Style Music Teaser",
+      "category": "Lyrics & Music",
+      "description": "A teaser for a new single or album on Reels and TikTok",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/fluid-light-teaser.gif",
+      "template_url": "https://ultramotion.ai/templates/fluid-light-teaser/",
+      "sample_by": ""
+    },
+    {
+      "id": "rap-lyric-video",
+      "name": "Rap Lyric Video",
+      "category": "Lyrics & Music",
+      "description": "A rap verse in full-width blocks, lit word by word, rhymes in colour",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/rap-lyric-video.gif",
+      "template_url": "https://ultramotion.ai/templates/rap-lyric-video/",
+      "sample_by": ""
+    },
+    {
+      "id": "karaoke-ktv",
+      "name": "KTV Karaoke Backing Track",
+      "category": "Lyrics & Music",
+      "description": "Two staggered KTV lines that wipe in colour, over a backing track",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/karaoke-ktv.gif",
+      "template_url": "https://ultramotion.ai/templates/karaoke-ktv/",
+      "sample_by": ""
+    },
+    {
+      "id": "karaoke-ballpark",
+      "name": "Ballpark Sing-Along Video Board",
+      "category": "Lyrics & Music",
+      "description": "A sing-along on the big screen at a ballpark, a show, a party",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/karaoke-ballpark.gif",
+      "template_url": "https://ultramotion.ai/templates/karaoke-ballpark/",
+      "sample_by": ""
+    },
+    {
+      "id": "glitch-lyric-card",
+      "name": "VHS Glitch Lyric Video",
+      "category": "Lyrics & Music",
+      "description": "A single release, a lyric card, a band promo",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/glitch-lyric-card.gif",
+      "template_url": "https://ultramotion.ai/templates/glitch-lyric-card/",
+      "sample_by": ""
+    },
+    {
+      "id": "neon-single-cover",
+      "name": "Neon Single Cover",
+      "category": "Lyrics & Music",
+      "description": "A moving cover for a single, an album, a playlist",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/neon-single-cover.gif",
+      "template_url": "https://ultramotion.ai/templates/neon-single-cover/",
+      "sample_by": ""
+    },
+    {
+      "id": "neon-motel-sign",
+      "name": "Route 66 Motel Neon Sign",
+      "category": "Signs & Posters",
+      "description": "A motel, a roadside diner, a gas station",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/neon-motel-sign.gif",
+      "template_url": "https://ultramotion.ai/templates/neon-motel-sign/",
+      "sample_by": ""
+    },
+    {
+      "id": "kinetic-event-poster",
+      "name": "Swiss Poster Style Kinetic Type",
+      "category": "Signs & Posters",
+      "description": "A gig, a market, a pop-up, a talk night",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kinetic-event-poster.gif",
+      "template_url": "https://ultramotion.ai/templates/kinetic-event-poster/",
+      "sample_by": ""
+    },
+    {
+      "id": "glitch-club-poster",
+      "name": "Glitch Club Night Poster",
+      "category": "Signs & Posters",
+      "description": "A techno night, a club, a party",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/glitch-club-poster.gif",
+      "template_url": "https://ultramotion.ai/templates/glitch-club-poster/",
+      "sample_by": ""
+    },
+    {
+      "id": "neon-on-your-photo",
+      "name": "Neon Sign on Your Shopfront Photo",
+      "category": "Signs & Posters",
+      "description": "Your own shopfront photo, with the sign switching on over it",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/neon-on-your-photo.gif",
+      "template_url": "https://ultramotion.ai/templates/neon-on-your-photo/",
+      "sample_by": ""
+    },
+    {
+      "id": "countdown-poster",
+      "name": "Kinetic Type Countdown",
+      "category": "Signs & Posters",
+      "description": "Doors open, a gig, a launch, midnight",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/countdown-poster.gif",
+      "template_url": "https://ultramotion.ai/templates/countdown-poster/",
+      "sample_by": ""
+    },
+    {
+      "id": "pixel-cafe-menu",
+      "name": "Pixel Art Cafe Menu Board",
+      "category": "Signs & Posters",
+      "description": "A looping menu screen or a new-item poster for a shop",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/pixel-cafe-menu.gif",
+      "template_url": "https://ultramotion.ai/templates/pixel-cafe-menu/",
+      "sample_by": ""
+    },
+    {
+      "id": "quote-poster",
+      "name": "Kinetic Type Quote",
+      "category": "Signs & Posters",
+      "description": "A quote, a line from a book or a talk",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/quote-poster.gif",
+      "template_url": "https://ultramotion.ai/templates/quote-poster/",
+      "sample_by": ""
+    },
+    {
+      "id": "van-gogh",
+      "name": "Van Gogh Painting Animation",
+      "category": "Art in Motion",
+      "description": "Art explainers, a painting talk, an exhibition",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/van-gogh.gif",
+      "template_url": "https://ultramotion.ai/templates/van-gogh/",
+      "sample_by": ""
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo Painting Animation",
+      "category": "Art in Motion",
+      "description": "A painting talk or an exhibition: a painting with no visible strokes, laid stroke by stroke out of a bare panel",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/leonardo.gif",
+      "template_url": "https://ultramotion.ai/templates/leonardo/",
+      "sample_by": ""
+    },
+    {
+      "id": "paper-marbling",
+      "name": "Paper Marbling Animation",
+      "category": "Art in Motion",
+      "description": "A class, a studio or a show, in paint marbled on water",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/paper-marbling.gif",
+      "template_url": "https://ultramotion.ai/templates/paper-marbling/",
+      "sample_by": ""
+    },
+    {
+      "id": "monet",
+      "name": "Monet Painting Animation",
+      "category": "Art in Motion",
+      "description": "Art explainers, Impressionism, an exhibition",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/monet.gif",
+      "template_url": "https://ultramotion.ai/templates/monet/",
+      "sample_by": ""
+    },
+    {
+      "id": "ink-your-picture",
+      "name": "Ink Wash Animation from a Picture",
+      "category": "Art in Motion",
+      "description": "Turn a painting or a photo into moving ink",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ink-your-picture.gif",
+      "template_url": "https://ultramotion.ai/templates/ink-your-picture/",
+      "sample_by": ""
+    },
+    {
+      "id": "ink-seasons",
+      "name": "Ink Wash Seasons",
+      "category": "Art in Motion",
+      "description": "Seasonal greetings: solar terms, Lunar New Year, Mid-Autumn",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ink-seasons.gif",
+      "template_url": "https://ultramotion.ai/templates/ink-seasons/",
+      "sample_by": ""
+    },
+    {
+      "id": "spotify-wrapped-year-in-review",
+      "name": "Spotify Wrapped Style Year in Review",
+      "category": "Greetings & Moments",
+      "description": "Anyone's year as a Wrapped-style story, one stat a screen, in the look of the 2025 Wrapped: op-art, a red year, fat blue numbers",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/spotify-wrapped-year-in-review.gif",
+      "template_url": "https://ultramotion.ai/templates/spotify-wrapped-year-in-review/",
+      "sample_by": ""
+    },
+    {
+      "id": "year-in-review",
+      "name": "Year in Review Video",
+      "category": "Greetings & Moments",
+      "description": "Your year: twelve photos, a few numbers, one line to end on",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/year-in-review.gif",
+      "template_url": "https://ultramotion.ai/templates/year-in-review/",
+      "sample_by": ""
+    },
+    {
+      "id": "karaoke-birthday-song",
+      "name": "Birthday Song Card",
+      "category": "Greetings & Moments",
+      "description": "A birthday card for the family chat, each line written as it is sung, with their name in the song",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/karaoke-birthday-song.gif",
+      "template_url": "https://ultramotion.ai/templates/karaoke-birthday-song/",
+      "sample_by": ""
+    },
+    {
+      "id": "paper-save-the-date",
+      "name": "Pop-up Card Save the Date",
+      "category": "Greetings & Moments",
+      "description": "A wedding invitation, a save the date, an anniversary invite",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/paper-save-the-date.gif",
+      "template_url": "https://ultramotion.ai/templates/paper-save-the-date/",
+      "sample_by": ""
+    },
+    {
+      "id": "pixel-birthday-level-up",
+      "name": "Pok\u00e9mon Style Level Up Birthday",
+      "category": "Greetings & Moments",
+      "description": "A birthday or anniversary card from your own photo \u2014 a pet, a kid",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/pixel-birthday-level-up.gif",
+      "template_url": "https://ultramotion.ai/templates/pixel-birthday-level-up/",
+      "sample_by": ""
+    },
+    {
+      "id": "new-year-particles",
+      "name": "Particle New Year Greeting",
+      "category": "Greetings & Moments",
+      "description": "New Year greetings, a party opener",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/new-year-particles.gif",
+      "template_url": "https://ultramotion.ai/templates/new-year-particles/",
+      "sample_by": ""
+    },
+    {
+      "id": "paper-cut-new-year",
+      "name": "Paper Cut Chinese New Year Greeting",
+      "category": "Greetings & Moments",
+      "description": "A Lunar New Year greeting for family and group chats",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/paper-cut-new-year.gif",
+      "template_url": "https://ultramotion.ai/templates/paper-cut-new-year/",
+      "sample_by": ""
+    },
+    {
+      "id": "pixel-route-map",
+      "name": "Super Mario World Map Style Route",
+      "category": "Greetings & Moments",
+      "description": "A road trip or an itinerary; also a course path or an onboarding flow",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/pixel-route-map.gif",
+      "template_url": "https://ultramotion.ai/templates/pixel-route-map/",
+      "sample_by": ""
+    },
+    {
+      "id": "neon-shop-sign",
+      "name": "Hong Kong Neon Sign",
+      "category": "More",
+      "description": "A shop that opens at night, an opening, a new sign",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/neon-shop-sign.gif",
+      "template_url": "https://ultramotion.ai/templates/neon-shop-sign/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-space-elevator",
+      "name": "Kurzgesagt Style Space Elevator Explainer",
+      "category": "More",
+      "description": "How a megastructure gets built, step by step: a rocket cut-away, the whole thing to scale, the station, the cable, the anchor, the climber \u2014 every part a moving vector",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-space-elevator.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-space-elevator/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-human-origins",
+      "name": "Kurzgesagt Style Human Origins",
+      "category": "More",
+      "description": "A very long history in about a minute: walking upright, stone tools, fire, out of Africa, the ice age, farming \u2014 ending on one timeline",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-human-origins.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-human-origins/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-army-ant-raid",
+      "name": "Kurzgesagt Style Army Ant Raid",
+      "category": "More",
+      "description": "How a swarm works together: a living nest, a bridge of bodies, soldiers and workers \u2014 two hundred thousand ants moving like one animal",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-army-ant-raid.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-army-ant-raid/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-dinosaur-extinction",
+      "name": "Kurzgesagt Style Dinosaur Extinction",
+      "category": "More",
+      "description": "One huge moment in Earth\u2019s history, start to finish: the asteroid, the impact, the tsunami, the fires, the long dark \u2014 and the birds and tiny mammals that made it",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-dinosaur-extinction.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-dinosaur-extinction/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-life-after-people",
+      "name": "Kurzgesagt Style Life After People",
+      "category": "More",
+      "description": "If every human vanished tomorrow, what happens to the cities, ports, railways and bridges \u2014 time skips ahead to ten thousand years, every frame changing",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-life-after-people.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-life-after-people/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-inside-the-body",
+      "name": "Kurzgesagt Style Inside the Body",
+      "category": "More",
+      "description": "Go under the skin and narrate a battle you never see: bacteria, macrophages, blood vessels, neutrophils \u2014 every cell alive and moving",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-inside-the-body.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-inside-the-body/",
+      "sample_by": ""
+    },
+    {
+      "id": "kurzgesagt-style-what-if",
+      "name": "Kurzgesagt Style What If",
+      "category": "More",
+      "description": "One \"what if\" played out on real places at real scale: chapter cards, a violet world changing, a ruler, a calm voice",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/kurzgesagt-style-what-if.gif",
+      "template_url": "https://ultramotion.ai/templates/kurzgesagt-style-what-if/",
+      "sample_by": ""
+    },
+    {
+      "id": "ktv-duet",
+      "name": "KTV Duet Karaoke Lyrics",
+      "category": "More",
+      "description": "A duet: his lines, her lines and both together in their own colours, the next line always showing",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ktv-duet.gif",
+      "template_url": "https://ultramotion.ai/templates/ktv-duet/",
+      "sample_by": ""
+    },
+    {
+      "id": "neon-rainy-window",
+      "name": "Neon Sign Through a Rainy Window",
+      "category": "More",
+      "description": "A late-night shop, a city at night, a mood piece",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/neon-rainy-window.gif",
+      "template_url": "https://ultramotion.ai/templates/neon-rainy-window/",
+      "sample_by": ""
+    },
+    {
+      "id": "neon-arrow-sign",
+      "name": "Neon Arrow Sign",
+      "category": "More",
+      "description": "A shop upstairs, a basement bar, a place that is hard to find",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/neon-arrow-sign.gif",
+      "template_url": "https://ultramotion.ai/templates/neon-arrow-sign/",
+      "sample_by": ""
+    },
+    {
+      "id": "ink-creatures",
+      "name": "Chinese Ink Wash Animation",
+      "category": "More",
+      "description": "Chinese-style content, a culture explainer, a brand opener",
+      "preview": "https://raw.githubusercontent.com/sunsiyuan/awesome-claude-video-styles/main/previews/ink-creatures.gif",
+      "template_url": "https://ultramotion.ai/templates/ink-creatures/",
+      "sample_by": ""
+    }
+  ]
+}

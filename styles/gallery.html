@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReelAnvil Styles — Pick a look, see the preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, -apple-system, "Segoe UI", sans-serif; background: #0d0f12; color: #f4f6f8; padding: 32px 20px 80px; }
+  header { max-width: 1100px; margin: 0 auto 24px; }
+  h1 { font-size: 34px; letter-spacing: -0.02em; }
+  h1 span { color: #FFD60A; }
+  p.sub { color: #9aa4b2; margin-top: 8px; line-height: 1.5; max-width: 720px; }
+  p.sub a { color: #38bdf8; }
+  .controls { max-width: 1100px; margin: 0 auto 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .controls input, .controls select { background: #161a20; color: #f4f6f8; border: 1px solid #2a2f38; border-radius: 10px; padding: 10px 14px; font-size: 15px; }
+  .controls input { flex: 1; min-width: 220px; }
+  #count { color: #9aa4b2; align-self: center; }
+  #grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: #161a20; border: 1px solid #2a2f38; border-radius: 14px; overflow: hidden; cursor: pointer; text-align: left; color: #f4f6f8; padding: 0; font: inherit; }
+  .card:hover, .card.selected { border-color: #FFD60A; }
+  .card img { width: 100%; height: 150px; object-fit: cover; display: block; background: #000; }
+  .card .body { padding: 12px 14px 14px; }
+  .card h3 { font-size: 16px; line-height: 1.25; }
+  .card .cat { color: #38bdf8; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-top: 6px; }
+  .card p { color: #9aa4b2; font-size: 13px; line-height: 1.45; margin-top: 6px; }
+  .badge { display: inline-block; background: #FFD60A; color: #111; font-size: 11px; font-weight: 800; border-radius: 6px; padding: 2px 7px; margin-top: 8px; }
+  #picked { max-width: 1100px; margin: 24px auto 0; background: #161a20; border: 1px solid #FFD60A; border-radius: 14px; padding: 20px; display: none; }
+  #picked h2 { font-size: 20px; }
+  #picked .row { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 12px; }
+  #picked img { width: 260px; border-radius: 10px; }
+  #picked .info { flex: 1; min-width: 260px; }
+  #picked p { color: #9aa4b2; line-height: 1.5; margin-top: 8px; }
+  .swatches { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .sw { width: 44px; height: 44px; border-radius: 8px; border: 1px solid #ffffff33; }
+  #picked code { display: block; background: #0d0f12; border: 1px solid #2a2f38; border-radius: 8px; padding: 10px 12px; margin-top: 12px; font-size: 14px; word-break: break-all; }
+  #picked button { margin-top: 12px; background: #FFD60A; color: #111; border: 0; border-radius: 10px; padding: 10px 18px; font-size: 15px; font-weight: 700; cursor: pointer; }
+  #picked a { color: #38bdf8; }
+  footer { max-width: 1100px; margin: 32px auto 0; color: #9aa4b2; font-size: 13px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ReelAnvil <span>Styles</span></h1>
+  <p class="sub">103 video styles from <a href="https://github.com/sunsiyuan/awesome-claude-video-styles">sunsiyuan/awesome-claude-video-styles</a> (CC BY 4.0 — list shared with attribution, videos and prompts belong to their creators). Watch the preview, pick a style, and your agent builds your reel in that look. 12 styles have a full ReelAnvil theme ready — the rest can be built from their preview.</p>
+</header>
+<div class="controls">
+  <input id="search" type="search" placeholder="Search styles… (linear, kurzgesagt, neon, glitch…)">
+  <select id="category"><option value="">All categories</option></select>
+  <span id="count"></span>
+</div>
+<div id="grid"></div>
+<section id="picked"></section>
+<footer>Style names that match real brands are used as in the source list — as a description of a look to be inspired by, not as an endorsement or affiliation. ReelAnvil renders everything locally in code; it does not copy the original prompts or sample videos.</footer>
+<script>
+let styles = [], themes = {};
+async function load() {
+  const s = await fetch('styles.json').then(r => r.json());
+  styles = s.styles || s;
+  const t = await fetch('themes.json').then(r => r.json());
+  (t.themes || []).forEach(x => themes[x.id] = x);
+  const cats = [...new Set(styles.map(x => x.category))];
+  const sel = document.getElementById('category');
+  cats.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o); });
+  render();
+  document.getElementById('search').addEventListener('input', render);
+  sel.addEventListener('change', render);
+}
+function render() {
+  const q = document.getElementById('search').value.toLowerCase();
+  const cat = document.getElementById('category').value;
+  const list = styles.filter(x => (!cat || x.category === cat) && (!q || (x.name + ' ' + x.description + ' ' + x.id).toLowerCase().includes(q)));
+  document.getElementById('count').textContent = list.length + ' styles';
+  const grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  list.forEach(x => {
+    const b = document.createElement('button');
+    b.className = 'card';
+    b.innerHTML = '<img loading="lazy" src="' + x.preview + '" alt="' + x.name + ' preview">' +
+      '<span class="body"><h3>' + x.name + '</h3><span class="cat">' + x.category + '</span><p>' + x.description + '</p>' +
+      (themes[x.id] ? '<span class="badge">ReelAnvil theme ready</span>' : '') + '</span>';
+    b.onclick = () => pick(x, b);
+    grid.appendChild(b);
+  });
+}
+function pick(x, el) {
+  document.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+  el.classList.add('selected');
+  const t = themes[x.id];
+  const sw = t ? '<div class="swatches">' + Object.values(t.palette).map(c => '<span class="sw" title="' + c + '" style="background:' + c + '"></span>').join('') + '</div><p><b style="color:#f4f6f8">ReelAnvil theme:</b> ' + t.motion.signature + ' — ' + t.layout + ' (stack: ' + t.stack + ')</p>' : '<p>No ready-made theme yet — your agent will build one from this preview and description, in its own words.</p>';
+  const cmd = 'Use ReelAnvil style: ' + x.id + ' (' + x.name + ')';
+  document.getElementById('picked').style.display = 'block';
+  document.getElementById('picked').innerHTML = '<h2>' + x.name + '</h2><div class="row"><img src="' + x.preview + '" alt="' + x.name + ' preview"><div class="info"><p>' + x.description + '</p><p>Category: ' + x.category + (x.sample_by ? ' · Sample by ' + x.sample_by : '') + '</p>' + sw + '<code>' + cmd + '</code><button onclick="navigator.clipboard.writeText(\'' + cmd.replace(/'/g, "\\'") + '\')">Copy this for your agent</button> <a href="' + x.template_url + '" target="_blank" rel="noopener">See the original template →</a></div></div>';
+  document.getElementById('picked').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+load();
+</script>
+</body>
+</html>

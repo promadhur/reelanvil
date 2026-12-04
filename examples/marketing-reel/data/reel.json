@@ -1,0 +1,87 @@
+{
+  "beats": [
+    {
+      "detail": "Niche, topic, platform \u2014 the agent picks your stack.",
+      "duration": 3.0,
+      "headline": "Answer 11 questions",
+      "id": "b1",
+      "label": "01 / ASK",
+      "start": 2.0
+    },
+    {
+      "detail": "Copy, colours and timings \u2014 change one file, re-render.",
+      "duration": 3.5,
+      "headline": "One JSON drives every scene",
+      "id": "b2",
+      "label": "02 / FORGE",
+      "start": 5.0
+    },
+    {
+      "detail": "1080\u00d71920, 30 fps, watermark-free MP4.",
+      "duration": 3.0,
+      "headline": "Local render in seconds",
+      "id": "b3",
+      "label": "03 / RENDER",
+      "start": 8.5
+    }
+  ],
+  "captions": [
+    {
+      "duration": 2.0,
+      "id": "c1",
+      "start": 0.0,
+      "text": "Stop editing. Start forging."
+    },
+    {
+      "duration": 3.0,
+      "id": "c2",
+      "start": 2.0,
+      "text": "Answer 11 questions \u2014 the agent picks your stack."
+    },
+    {
+      "duration": 3.5,
+      "id": "c3",
+      "start": 5.0,
+      "text": "One JSON drives every scene and colour."
+    },
+    {
+      "duration": 3.0,
+      "id": "c4",
+      "start": 8.5,
+      "text": "Local render, watermark-free."
+    },
+    {
+      "duration": 3.5,
+      "id": "c5",
+      "start": 11.5,
+      "text": "Forge your first reel today."
+    }
+  ],
+  "colors": {
+    "accent": "#FFD60A",
+    "background": "#150826",
+    "captionBg": "rgba(21, 8, 38, 0.85)",
+    "muted": "#D8B4FE",
+    "surface": "#2B115E",
+    "text": "#FFFFFF"
+  },
+  "hook": {
+    "duration": 2.0,
+    "headline": "Stop editing. Start forging.",
+    "start": 0.0,
+    "subline": "Reels in code. No timeline. No watermark."
+  },
+  "meta": {
+    "duration": 15,
+    "fps": 30,
+    "height": 1920,
+    "title": "ReelAnvil \u2014 Stop editing. Start forging.",
+    "width": 1080
+  },
+  "payoff": {
+    "cta": "github.com/promadhur/reelanvil",
+    "duration": 3.5,
+    "headline": "Forge your first reel today.",
+    "start": 11.5
+  }
+}

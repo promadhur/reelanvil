@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>s03-payoff</title>
+  <style>
+    @font-face {
+      font-family: "ReelSans";
+      src: url("../assets/fonts/inter-var.woff2") format("woff2");
+      font-weight: 400 800;
+      font-display: block;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #08090A;
+      color: #F7F8F8;
+      font-family: "ReelSans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    #root {
+      width: 1080px;
+      height: 1920px;
+      padding: 280px 200px 480px 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 44px;
+      background: #08090A;
+    }
+
+    .mark {
+      width: 72px;
+      height: 112px;
+      border: 3px solid #F7F8F8;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .mark-line {
+      width: 100%;
+      height: 2px;
+      background: #8A8F98;
+    }
+
+    .mark-diamond {
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      background: #5E6AD2;
+      transform: rotate(45deg);
+    }
+
+    h1 {
+      font-size: 64px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #F7F8F8;
+    }
+
+    .cta {
+      align-self: flex-start;
+      padding: 22px 36px;
+      background: #101214;
+      border: 2px solid #5E6AD2;
+      border-radius: 16px;
+      font-size: 34px;
+      font-weight: 700;
+      color: #5E6AD2;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="s03-payoff" data-width="1080" data-height="1920" data-duration="3.5">
+    <div class="mark" id="mark">
+      <div class="mark-line"></div>
+      <div class="mark-diamond" id="diamond"></div>
+    </div>
+    <h1 id="headline">Forge your first reel today.</h1>
+    <div class="cta" id="cta">github.com/promadhur/reelanvil</div>
+  </div>
+
+  <script src="../assets/vendor/gsap.min.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+
+    function buildPayoffTimeline() {
+      const payoffTl = gsap.timeline({ paused: true });
+
+      payoffTl.fromTo("#mark", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power2.out" }, 0);
+      payoffTl.fromTo("#diamond", { scale: 0.4 }, { scale: 1, duration: 0.5, ease: "back.out(1.7)" }, 0.15);
+      payoffTl.fromTo("#headline", { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out" }, 0.25);
+      payoffTl.fromTo("#cta", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, 0.65);
+
+      window.__timelines["s03-payoff"] = payoffTl;
+    }
+
+    buildPayoffTimeline();
+  </script>
+</body>
+</html>
