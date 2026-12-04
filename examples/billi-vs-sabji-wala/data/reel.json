@@ -1,0 +1,87 @@
+{
+  "beats": [
+    {
+      "detail": "Thele se seedha, bina puche. Bhai, kya chori hai!",
+      "duration": 3.0,
+      "headline": "Billi ne baingan utha liya!",
+      "id": "b1",
+      "label": "01 / CHORI",
+      "start": 2.0
+    },
+    {
+      "detail": "Arre meri sabji! Bhaag billi, bhaag!",
+      "duration": 3.5,
+      "headline": "Sabji wala jhadoo leke aaya",
+      "id": "b2",
+      "label": "02 / CHASE",
+      "start": 5.0
+    },
+    {
+      "detail": "Sabji wala haar gaya \u2014 ab dhaniya free mein dega.",
+      "duration": 3.0,
+      "headline": "Billi jeet gayi, free dhaniya!",
+      "id": "b3",
+      "label": "03 / JEET",
+      "start": 8.5
+    }
+  ],
+  "captions": [
+    {
+      "duration": 2.0,
+      "id": "c1",
+      "start": 0.0,
+      "text": "Billi vs Sabji Wala!"
+    },
+    {
+      "duration": 3.0,
+      "id": "c2",
+      "start": 2.0,
+      "text": "Billi ne baingan utha liya, bhai!"
+    },
+    {
+      "duration": 3.5,
+      "id": "c3",
+      "start": 5.0,
+      "text": "Sabji wala aaya jhadoo leke, bhaag billi!"
+    },
+    {
+      "duration": 3.0,
+      "id": "c4",
+      "start": 8.5,
+      "text": "Billi jeet gayi, free dhaniya!"
+    },
+    {
+      "duration": 3.5,
+      "id": "c5",
+      "start": 11.5,
+      "text": "Winner: Billi. Follow for Round 2!"
+    }
+  ],
+  "colors": {
+    "accent": "#FFD60A",
+    "background": "#0A0A0A",
+    "captionBg": "rgba(10, 10, 10, 0.85)",
+    "muted": "#B8B8B8",
+    "surface": "#1A1A1A",
+    "text": "#FFFFFF"
+  },
+  "hook": {
+    "duration": 2.0,
+    "headline": "BILLI vs SABJI WALA",
+    "start": 0.0,
+    "subline": "ROUND 1... FIGHT!"
+  },
+  "meta": {
+    "duration": 15,
+    "fps": 30,
+    "height": 1920,
+    "title": "Billi vs Sabji Wala \u2014 Street Fighter Style",
+    "width": 1080
+  },
+  "payoff": {
+    "cta": "Follow for Round 2 \u2014 kal phir ladai!",
+    "duration": 3.5,
+    "headline": "WINNER: BILLI",
+    "start": 11.5
+  }
+}
