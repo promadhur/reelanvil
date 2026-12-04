@@ -18,7 +18,7 @@ Drop `SKILL.md` into your project or agent skills directory:
 - **Codex / Cursor / GitHub Copilot**: Keep `SKILL.md` at the repo root and reference `@SKILL.md` when starting a reel.
 - **Gemini**: Attach `SKILL.md` or paste its contents at the start of a session.
 
-The agent will run the 10-question intake, recommend a stack and 2-second hook, write `video.md`, and wait for your approval before creating files or running commands.
+The agent will first ask you for your niche and topic, then run the 11-question intake, recommend a stack and 2-second hook, write `video.md`, and wait for your approval before creating files or running commands.
 
 ## Local Assets
 

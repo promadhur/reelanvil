@@ -50,7 +50,7 @@ Write every template, script, and scene file the way a working developer writes 
 
 ## Workflow
 
-1. **Intake (Questionnaire)**: Ask the 10-item questionnaire below (skip any item already answered in the prompt or `video.md`).
+1. **Intake (Questionnaire)**: Ask the 11-item questionnaire below — always ask the user for their niche (Q1) and topic (Q2) first, in plain words, and do not guess either one. Skip any item already answered in the prompt or `video.md`.
 2. **Brief & Stack Lock**: Write or update `video.md` with the recommended stack, template choice, first-2-second hook, scene-by-scene timing, licence notes, and build order. Ask for approval before writing code.
 3. **Scaffold**: Create the project folder and `data/reel.json` (read-only until approved).
 4. **Build Scene-by-Scene**: Implement Scene 1 (0–2s Hook) first, then each subsequent scene (one file per scene, <=150 lines).
@@ -60,18 +60,19 @@ Write every template, script, and scene file the way a working developer writes 
 
 ## Questionnaire
 
-Present these 10 questions in one numbered message. If the user already supplied partial details, infer sensible defaults and confirm them.
+Present these 11 questions in one numbered message. **Ask Q1 and Q2 first and wait for the user's answer before recommending a stack, hook, or template — never guess the niche or the topic.** If the user already supplied partial details, use them; for anything else, infer a sensible default and confirm it.
 
-1. **Platform**: Instagram Reels, TikTok, YouTube Shorts, LinkedIn, or cross-post?
-2. **Goal**: Explain a concept, product demo, tutorial, data visual, portfolio loop, or CTA?
-3. **Topic**: What is the core message or subject in 1–2 sentences?
-4. **Dimension**: `2D` (motion graphics/UI/text/charts), `3D` (spatial objects/camera), or `4D` (3D evolving over time — morphing, simulation, camera orbit along a timeline; not a separate tool)?
-5. **Length**: Target duration between `7s` and `34s` (default `15s`)?
-6. **Skill level**: Beginner (minimal edits), Intermediate (comfortable with HTML/CSS/JSON), or Developer (custom shaders/Python/React)?
-7. **Voiceover**: `Yes` (existing local audio file or planned script) or `No` (visual + captions only)?
-8. **Captions**: `Yes` (burned-in word/phrase captions — recommended) or `No`?
-9. **Assets**: None (pure code), local files (logo, SVG, screenshots, audio, `.woff2` fonts), or placeholder shapes first?
-10. **Token budget**: `Tight` (reuse starter template + JSON swap only), `Standard` (custom 2–4 scenes), or `High` (custom 3D/Manim/Blender scenes)?
+1. **Niche**: What niche / audience is this reel for? (e.g. personal finance, fitness, coding, history, cooking, optometry) — ask the user, do not assume it from the channel or earlier reels.
+2. **Topic**: Within that niche, what is this one reel about, in 1–2 sentences? What exact point should the viewer walk away with?
+3. **Platform**: Instagram Reels, TikTok, YouTube Shorts, LinkedIn, or cross-post?
+4. **Goal**: Explain a concept, product demo, tutorial, data visual, portfolio loop, or CTA?
+5. **Dimension**: `2D` (motion graphics/UI/text/charts), `3D` (spatial objects/camera), or `4D` (3D evolving over time — morphing, simulation, camera orbit along a timeline; not a separate tool)?
+6. **Length**: Target duration between `7s` and `34s` (default `15s`)?
+7. **Skill level**: Beginner (minimal edits), Intermediate (comfortable with HTML/CSS/JSON), or Developer (custom shaders/Python/React)?
+8. **Voiceover**: `Yes` (existing local audio file or planned script) or `No` (visual + captions only)?
+9. **Captions**: `Yes` (burned-in word/phrase captions — recommended) or `No`?
+10. **Assets**: None (pure code), local files (logo, SVG, screenshots, audio, `.woff2` fonts), or placeholder shapes first?
+11. **Token budget**: `Tight` (reuse starter template + JSON swap only), `Standard` (custom 2–4 scenes), or `High` (custom 3D/Manim/Blender scenes)?
 
 ## Stack Decision Table
 
@@ -122,9 +123,10 @@ reel-project/
 # Video Brief: <Project Title>
 
 ## 1. Questionnaire Summary
+- **Niche**: <user's niche / audience — asked, never guessed>
+- **Topic**: <1–2 sentence core message within that niche>
 - **Platform**: Instagram Reels | TikTok | YouTube Shorts | LinkedIn
 - **Goal**: Explain | Demo | Tutorial | Data Visual | Loop | CTA
-- **Topic**: <1–2 sentence core message>
 - **Dimension**: 2D | 3D | 4D (3D over time)
 - **Duration / FPS**: <e.g., 15s @ 30fps> (valid range: 7–34s)
 - **Skill Level**: Beginner | Intermediate | Developer
@@ -159,7 +161,7 @@ reel-project/
 ## 5. Mechanical Gates (Before Review)
 - [ ] All scene files <=150 lines
 - [ ] No external network fetches, `Date.now()`, unseeded `Math.random()`, or `repeat: -1`
-- [ ] Text and captions inside 9:16 safe zones
+- [ ] Text and captions inside 9:16 safe zones — use scene padding 280px top / 200px sides / 480px bottom and captions 600px from the bottom. Do not go narrower than 200px sides / 600px caption bottom: 320px / 700px was tried and made `check` fail with caption-overlap errors.
 - [ ] `npx hyperframes lint` passed
 - [ ] `npx hyperframes check` passed
 - [ ] Keyframe snapshots verified (`0.5s`, mid-point, end)
